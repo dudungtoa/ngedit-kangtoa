@@ -1,0 +1,11 @@
+ngedit-kangtoa/
+├── app/
+│   ├── __init__.py
+│   ├── main.py              # FastAPI: job queue, progress bar, LLM planner, Voicebox, skills, n8n
+│   ├── video_engine.py      # Eksekutor FFmpeg: preset (termasuk Kinetic UI Reels), beat-sync, 720p/1080p
+│   └── templates/
+│       └── dashboard.html   # UI 4 Menu: Edit Studio, Voicebox Karaoke, Learned Skills, Integrasi & n8n
+├── data/                    # SQLite, voice profiles permanen, & temp uploads/renders (auto-clean 24 jam)
+├── .env.example
+├── .gitignore
+└── requirements.txt
